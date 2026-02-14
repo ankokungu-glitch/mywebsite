@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy 20th Birthday Mitchelle 💜</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#d9b3ff,#f3d1ff,#cba6ff);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:#4b2e83;
+}
+
+header{
+    text-align:center;
+    padding:60px 20px 30px;
+}
+
+header h1{
+    font-size:3rem;
+    font-weight:700;
+}
+
+header p{
+    margin-top:10px;
+    font-size:1.1rem;
+}
+
+/* Floating Hearts */
+.heart{
+    position:fixed;
+    color:#fff;
+    animation:float 6s linear infinite;
+    font-size:20px;
+    opacity:0.7;
+}
+@keyframes float{
+    0%{transform:translateY(100vh) scale(0);}
+    100%{transform:translateY(-10vh) scale(1);}
+}
+
+/* Calendar */
+.calendar{
+    width:320px;
+    margin:40px auto;
+    background:rgba(255,255,255,0.3);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    padding:20px;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.calendar h2{
+    margin-bottom:10px;
+}
+
+.calendar table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+.calendar th, .calendar td{
+    padding:8px;
+}
+
+.special-day{
+    background:#b266ff;
+    color:white;
+    border-radius:50%;
+    font-weight:bold;
+    box-shadow:0 0 15px #b266ff;
+}
+
+/* Cards */
+.templates{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+    margin:50px 20px;
+}
+
+.card{
+    width:250px;
+    height:150px;
+    background:rgba(255,255,255,0.4);
+    backdrop-filter:blur(8px);
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+    background:rgba(255,255,255,0.6);
+}
+
+/* Modal */
+.modal{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    z-index:1000;
+}
+
+.modal-content{
+    background:linear-gradient(135deg,#f3d1ff,#d9b3ff);
+    padding:30px;
+    border-radius:20px;
+    max-width:800px;
+    width:100%;
+    max-height:90vh;
+    overflow-y:auto;
+    position:relative;
+    animation:fadeIn 0.6s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:scale(0.8);}
+    to{opacity:1; transform:scale(1);}
+}
+
+.close{
+    position:absolute;
+    right:20px;
+    top:15px;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* Gallery */
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:15px;
+    margin-top:20px;
+}
+
+.gallery img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* Letter */
+.letter{
+    font-family:'Great Vibes', cursive;
+    font-size:1.8rem;
+    line-height:1.8;
+    margin-top:20px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+
+/*Media screen for tablet size*/
+
+@media (max-width:770px){
+    header h1{
+        font-size: 2.2rem;
+    }
+    header p{
+        font-size: 1rem;
+    }
+    .card{
+        width: 280px;
+        height: 140px;
+    }
+    .calendar{
+        width: 85%;
+        max-width: 350px;
+    }
+    h2{
+        font-size: 2rem;
+    }
+    .modal-content{
+        max-width: 90%;
+    }
+    iframe{
+        width: 100% !important;
+        height: auto !important;
+        min-height: 300px;
+    }
+}
+
+/* Mobile Adjustments */
+
+@media (max-width:450px){
+    header h1{
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+    header p{
+        font-size: 0.9rem;
+    }
+    .calendar{
+        width: 90%;
+        max-width: 300px;
+        padding: 15px;
+    }
+    .calendar h2{
+        font-size: 1.5rem;
+    }
+    .calendar th, .calendar td{
+        padding: 5px;
+        font-size: 0.85rem;
+    }
+    .card{
+        width: 90%;
+        max-width: 280px;
+        height: 130px;
+        font-size: 0.95rem;
+    }
+    .templates{
+        margin: 30px 10px;
+        gap: 20px;
+    }
+    .modal-content{
+        padding: 20px;
+        border-radius: 15px;
+    }
+    .close{
+        font-size: 20px;
+        right: 15px;
+        top: 10px;
+    }
+    .letter{
+        font-size: 1.2rem;
+    }
+    .gallery{
+        grid-template-columns: 1fr;
+    }
+    iframe{
+        width: 100% !important;
+        height: auto !important;
+        min-height: 250px;
+    }
+    footer{
+        padding: 15px;
+        font-size: 0.9rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Happy 20th Birthday Mitchelle Mapenzi 💜</h1>
+<p>A small surprise made with love for you😍</p>
+</header>
+
+<!-- Calendar -->
+<div class="calendar">
+<h2>February 2026</h2>
+<table>
+<tr><th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+<tr><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td><td>14</td></tr>
+<tr><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td>
+<td class="special-day">21 💜</td></tr>
+<tr><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td><td>27</td><td>28</td></tr>
+</table>
+<p style="margin-top:10px;">The day a queen turned 20 👑</p>
+</div>
+
+<!-- Templates -->
+<div class="templates">
+<div class="card" onclick="openModal('moments')">💖 Mapenzi's Moments</div>
+<div class="card" onclick="openModal('music')">🎵 A Song For You</div>
+<div class="card" onclick="openModal('letter')">💌 A Letter To You</div>
+</div>
+
+<!-- Moments Modal -->
+<div class="modal" id="moments">
+<div class="modal-content">
+<span class="close" onclick="closeModal('moments')">&times;</span>
+<h2>Her Beautiful Moments 💕</h2>
+<div class="gallery">
+<img src="images 11.jpg" alt="">
+</div>
+<p style="margin-top:15px;">(Enjoy the memories 💜)</p>
+</div>
+</div>
+
+<!-- Music Modal -->
+<div class="modal" id="music">
+<div class="modal-content">
+<span class="close" onclick="closeModal('music')">&times;</span>
+<h2>This Song should remind you, you are the finest!😊🎶</h2>
+<iframe width="723" height="510" src="https://www.youtube.com/embed/ty2advRiWJM?list=RDty2advRiWJM" title="P Square - No One Like You [Official Video]" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p style="margin-top:15px;">Remember no one like you girl 💜</p>
+</div>
+</div>
+
+<!-- Letter Modal -->
+<div class="modal" id="letter">
+<div class="modal-content">
+<span class="close" onclick="closeModal('letter')">&times;</span>
+<h2>You kimtu 💜😂</h2>
+<div class="letter">
+Happy 20th Birthday, heri ya kuzaliwa Mitchelle... 💜  
+Najua hukuwa una expect this😂but anyways the rest aside leo ni siku yako  
+and I'm happy for you having make it this far despite challenges za life kila siku  
+na i like how umeikeep it real na umeprove that no matter what shit happens you still 
+stay strong, confident and courageous that's why you're celebrated today girl!  
+So as you step into your twenties, may your dreams grow bigger,  
+your confidence shine brighter, and your happiness multiply endlessly.  
+You deserve love that feels magical, joy that feels endless,  
+and memories that sparkle forever.  
+Happy Birthday Queen 👑  
+May 21st February always remind you how loved you are.
+</div>
+</div>
+</div>
+
+<footer>
+Made with love just for you, Mitchelle 💜
+</footer>
+
+<script>
+function openModal(id){
+    document.getElementById(id).style.display="flex";
+}
+function closeModal(id){
+    document.getElementById(id).style.display="none";
+}
+
+/* Floating Hearts Generator */
+setInterval(()=>{
+    const heart=document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML="💜";
+    heart.style.left=Math.random()*100+"vw";
+    heart.style.fontSize=(Math.random()*20+15)+"px";
+    document.body.appendChild(heart);
+    setTimeout(()=>{heart.remove();},6000);
+},800);
+</script>
+
+</body>
+</html>
